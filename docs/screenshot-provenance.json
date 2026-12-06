@@ -1,0 +1,59 @@
+{
+  "captured": "2026-12-05",
+  "scenario": "Pollution crisis",
+  "snapshot": "Day 1 10:03",
+  "annotation": "Numbered annotations and cropped interface panels retain their original values. Comparison combines two views of one experiment. The restoration image preserves the complete restored interface with three outline highlights; its before/after values are described in Markdown tables and linked original captures.",
+  "source_commit": "f0afd97998e2fc10d7fe6e015bb092b338419673",
+  "images": [
+    {
+      "file": "docs/images/originals/checkpoint-restored.png",
+      "sha256": "9875f918f80765398c8b87975c0fc9006d0315fa5e48cf938ae848d0ff32aa9b"
+    },
+    {
+      "file": "docs/images/originals/compare-top.png",
+      "sha256": "d01aa1e8341c529e15ec0d3e55f7456d87d7a6e76adbfe9420ed1044065c36a0"
+    },
+    {
+      "file": "docs/images/originals/compare-trajectory.png",
+      "sha256": "157ba16d80d730b8d75c61f91d307dffa23ea91d0575f38b5e959ffb9ecbcfba"
+    },
+    {
+      "file": "docs/images/originals/filter-installed.png",
+      "sha256": "876edcabcc3cf5239310fad22ce7f202c7aa00ef75b0c5f8c17365ec1a5aaf58"
+    },
+    {
+      "file": "docs/images/originals/history.png",
+      "sha256": "3cccd43952a13b00c8aadc36cb667e58fcd7bd03a4e3bbcfccd2d064278c84b3"
+    },
+    {
+      "file": "docs/images/originals/overview.png",
+      "sha256": "e8af9b9a5e6385109f823a3e962d520044846b6df83e592b9fab4525224a8c58"
+    },
+    {
+      "file": "docs/images/originals/resident.png",
+      "sha256": "e96307e42f3803c6e921691f17464f8b887eaecbbfa0753ebc77c428d20eaa6b"
+    }
+  ],
+  "annotated_images": [
+    {
+      "file": "docs/images/comparison.png",
+      "sha256": "90ee53a04f6d4a435a5383922d2b8e672c672666c9c3e029adbdd0abe70426bb"
+    },
+    {
+      "file": "docs/images/history.png",
+      "sha256": "b254c57bd3fe70bdc094ed8ff9c59769b4c7a8cc1fb0274d356cd1d9f0f058c4"
+    },
+    {
+      "file": "docs/images/overview.png",
+      "sha256": "877c8224aa0cbb1f92ecdb1d30162bf58359680f74062ff87494c3858e190492"
+    },
+    {
+      "file": "docs/images/residents.png",
+      "sha256": "e67778d13ee0398b23d12f6302ef905d6395546de71db7f46b4f875fe30d2eed"
+    },
+    {
+      "file": "docs/images/restore.png",
+      "sha256": "2867747f26414a6822045f123bf361bebf057c978ae6dfa536d2b95d2013ccf8"
+    }
+  ]
+}

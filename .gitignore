@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.tools/
+*.local
+.env
+.env.*
+.DS_Store
+*.log
+coverage/
+
+# Ignore dependency symlinks as well as directories
+node_modules
+.runtime/
