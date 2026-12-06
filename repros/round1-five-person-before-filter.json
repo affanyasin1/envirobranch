@@ -1,0 +1,5763 @@
+{
+  "version": 1,
+  "seed": "crisis",
+  "initialConfig": {
+    "seed": "crisis",
+    "population": 5,
+    "overrides": {
+      "factoryBaseEmission": 14
+    }
+  },
+  "params": {
+    "tickMinutes": 1,
+    "moveSpeed": 3,
+    "decisionIntervalMinutes": 30,
+    "factoryBaseEmission": 14,
+    "filterEmissionFactor": 0.15,
+    "filterInstallCost": 800,
+    "filterOperatingCost": 40,
+    "pollutionDiffusion": 0.12,
+    "pollutionDecay": 0.02,
+    "indoorExposureFactor": 0.25,
+    "noiseDiffusion": 0.1,
+    "noiseDecay": 0.03,
+    "noiseIndoorFactor": 0.5,
+    "factoryNoise": 6,
+    "wageDaily": 90,
+    "foodCost": 6,
+    "careCost": 25,
+    "dailyEssentialExpense": 8,
+    "rentDaily": 6,
+    "shopIncomePerCustomer": 5,
+    "factoryDailyRevenue": 260,
+    "hoursPerDay": 24
+  },
+  "rng": {
+    "state": 2274059538,
+    "draws": 458
+  },
+  "clock": {
+    "totalMinutes": 480,
+    "day": 1,
+    "hour": 8,
+    "minute": 0
+  },
+  "lastHour": 8,
+  "world": {
+    "width": 20,
+    "height": 20,
+    "cells": [
+      [
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.39294731663540006
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.10166820017620921
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.08198227193206549
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.1213633376173675
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.00019995663315057756
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.0636487097479403
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.3559343930333853
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.1291327669285238
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.33151807188987736
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.33162335855886343
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.350061328150332
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.07603149823844434
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.2904410588555038
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.3087979359552264
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.24985627438873054
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.05939744263887406
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.19296720419079066
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.3749644787050784
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.21057832185178996
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.010168980713933707
+        }
+      ],
+      [
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.23575806748121977
+        },
+        {
+          "kind": "road",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.12853547548875213
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.21325192898511888
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.021666523255407813
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.11146330097690225
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.3669949805364013
+        },
+        {
+          "kind": "path",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.3130166376940906
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.09594085887074472
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.32453249664977196
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.12468883628025651
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.09847651133313776
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.10524473479017615
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.08644190011546016
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.2175575372762978
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.319429421517998
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.34733327683061366
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.17780812922865152
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.14525828203186394
+        }
+      ],
+      [
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.049943383689969784
+        },
+        {
+          "kind": "road",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "factory",
+          "structureLabel": "Harbor Works",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "factory",
+          "structureLabel": "Harbor Works",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "factory",
+          "structureLabel": "Harbor Works",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "factory",
+          "structureLabel": "Harbor Works",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.05361997401341796
+        },
+        {
+          "kind": "path",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.22921528974547983
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Fern House",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Fern House",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Fern House",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.24168374733999373
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.30657974937930704
+        },
+        {
+          "kind": "grass",
+          "structure": "clinic",
+          "structureLabel": "Clover Clinic",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "clinic",
+          "structureLabel": "Clover Clinic",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "clinic",
+          "structureLabel": "Clover Clinic",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.2410831317305565
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.12433214122429491
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.2926877808757126
+        }
+      ],
+      [
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.35569053022190933
+        },
+        {
+          "kind": "road",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": "factory",
+          "structureLabel": "Harbor Works",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": "factory",
+          "structureLabel": "Harbor Works",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": "factory",
+          "structureLabel": "Harbor Works",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": "factory",
+          "structureLabel": "Harbor Works",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": "home",
+          "structureLabel": "Fern House",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": "home",
+          "structureLabel": "Fern House",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": "home",
+          "structureLabel": "Fern House",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": "clinic",
+          "structureLabel": "Clover Clinic",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": "clinic",
+          "structureLabel": "Clover Clinic",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": "clinic",
+          "structureLabel": "Clover Clinic",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.017787070106714965
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.055050181783735753
+        }
+      ],
+      [
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.0016026910394430162
+        },
+        {
+          "kind": "road",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "factory",
+          "structureLabel": "Harbor Works",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "factory",
+          "structureLabel": "Harbor Works",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "factory",
+          "structureLabel": "Harbor Works",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "factory",
+          "structureLabel": "Harbor Works",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.16715363059192898
+        },
+        {
+          "kind": "path",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.2624647646211088
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Fern House",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Fern House",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Fern House",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.3983829623088241
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.25774016501381997
+        },
+        {
+          "kind": "grass",
+          "structure": "clinic",
+          "structureLabel": "Clover Clinic",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "clinic",
+          "structureLabel": "Clover Clinic",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "clinic",
+          "structureLabel": "Clover Clinic",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.11296791853383184
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.15367635414004327
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.2750640452839434
+        }
+      ],
+      [
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.09332079160958529
+        },
+        {
+          "kind": "road",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "factory",
+          "structureLabel": "Harbor Works",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "factory",
+          "structureLabel": "Harbor Works",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "factory",
+          "structureLabel": "Harbor Works",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "factory",
+          "structureLabel": "Harbor Works",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.22535518240183594
+        },
+        {
+          "kind": "path",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.19123636418953538
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.168477756716311
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.12969255391508341
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.38835267014801506
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.10926977330818773
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.09598843073472381
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.06350979087874294
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.15080510610714556
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.06808181703090668
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.2671772454865277
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.37338151233270767
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.3898041549138725
+        }
+      ],
+      [
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.04928288068622351
+        },
+        {
+          "kind": "road",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.03414467237889767
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.19619225673377516
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.23085295585915447
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.07152370363473892
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.32501794267445805
+        },
+        {
+          "kind": "path",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.03559799222275615
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.20513197332620622
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.3614634715951979
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.2195779143832624
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.051262824796140194
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.36097169499844317
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.18246004404500127
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.22711662109941244
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.17937962617725134
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.0017985161393880844
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.05523416623473168
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.351603417750448
+        }
+      ],
+      [
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.3254670190624893
+        },
+        {
+          "kind": "road",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.1884590248577297
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.05149923311546445
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.1443072427995503
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.03090504724532366
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.14284307584166528
+        },
+        {
+          "kind": "path",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.08654853450134398
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.0772350468672812
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.019542603753507137
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.1220064708031714
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.08758444730192423
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.28222663272172216
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.2748732602223754
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.08718673754483462
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.02639560354873538
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.09072655802592636
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.22646801369264724
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.3781722276471555
+        }
+      ],
+      [
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.24708662098273637
+        },
+        {
+          "kind": "road",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.12143551725894214
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.24632630841806533
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.05403692731633783
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.3236722528934479
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.3048901850357652
+        },
+        {
+          "kind": "path",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.20851493598893286
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.03900934206321836
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.27168036047369243
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.23938056491315365
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.3242164499126375
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.26803249642252924
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.19750520000234248
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.28192752301692964
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.031331926397979264
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.34688791083171966
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.29653763864189386
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.0618784286081791
+        }
+      ],
+      [
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.26361754294484857
+        },
+        {
+          "kind": "road",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Worker's Lodge",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Worker's Lodge",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Worker's Lodge",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.20423677554354072
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.3634743385948241
+        },
+        {
+          "kind": "path",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.04873474910855294
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.12619187831878662
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.375701357331127
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.1893222817219794
+        },
+        {
+          "kind": "path",
+          "structure": "social",
+          "structureLabel": "Green Plaza",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": "social",
+          "structureLabel": "Green Plaza",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": "social",
+          "structureLabel": "Green Plaza",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": "social",
+          "structureLabel": "Green Plaza",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.3002423814497888
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.035920473560690884
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.018690649699419738
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.2626901611685753
+        }
+      ],
+      [
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.08082338636741043
+        },
+        {
+          "kind": "road",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": "home",
+          "structureLabel": "Worker's Lodge",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": "home",
+          "structureLabel": "Worker's Lodge",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": "home",
+          "structureLabel": "Worker's Lodge",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": "social",
+          "structureLabel": "Green Plaza",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": "social",
+          "structureLabel": "Green Plaza",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": "social",
+          "structureLabel": "Green Plaza",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": "social",
+          "structureLabel": "Green Plaza",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.0710018533281982
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.10194179741665721
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.12234388859942556
+        }
+      ],
+      [
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.290506071317941
+        },
+        {
+          "kind": "road",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Worker's Lodge",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Worker's Lodge",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Worker's Lodge",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.07694861944764853
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.22651552045717838
+        },
+        {
+          "kind": "path",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.051886213850229984
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.10268621928989888
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.025910814944654706
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.1367785536684096
+        },
+        {
+          "kind": "path",
+          "structure": "social",
+          "structureLabel": "Green Plaza",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": "social",
+          "structureLabel": "Green Plaza",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": "social",
+          "structureLabel": "Green Plaza",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": "social",
+          "structureLabel": "Green Plaza",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.06433229334652424
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.04670743132010102
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.150693067163229
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.398813112359494
+        }
+      ],
+      [
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.026367869880050424
+        },
+        {
+          "kind": "road",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.09441869910806418
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.1667826090939343
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.35442589316517115
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.2402233699336648
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.13312085215002298
+        },
+        {
+          "kind": "path",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.18590549398213627
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.14380487343296408
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.10771297719329596
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.25503269806504253
+        },
+        {
+          "kind": "path",
+          "structure": "social",
+          "structureLabel": "Green Plaza",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": "social",
+          "structureLabel": "Green Plaza",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": "social",
+          "structureLabel": "Green Plaza",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": "social",
+          "structureLabel": "Green Plaza",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.06968177845701576
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.3014878462068737
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.3677194989286363
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.21237607477232814
+        }
+      ],
+      [
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.29354501999914645
+        },
+        {
+          "kind": "road",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Market Flat",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Market Flat",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Market Flat",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.15007074819877744
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.02084536235779524
+        },
+        {
+          "kind": "path",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "shop",
+          "structureLabel": "Corner Shop",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "shop",
+          "structureLabel": "Corner Shop",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "shop",
+          "structureLabel": "Corner Shop",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.1699141222983599
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Alder House",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Alder House",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Alder House",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.3771589622832835
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.24839603537693622
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.23436926743015649
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.035184293147176506
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.0468530522659421
+        }
+      ],
+      [
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.09805732816457749
+        },
+        {
+          "kind": "road",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": "home",
+          "structureLabel": "Market Flat",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": "home",
+          "structureLabel": "Market Flat",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": "home",
+          "structureLabel": "Market Flat",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": "shop",
+          "structureLabel": "Corner Shop",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": "shop",
+          "structureLabel": "Corner Shop",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "path",
+          "structure": "shop",
+          "structureLabel": "Corner Shop",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.2783043815754354
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Alder House",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Alder House",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Alder House",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.007671232521533966
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.30323881879448894
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.3454135360196233
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.19611151926219464
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.23639928586781025
+        }
+      ],
+      [
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.04204992521554232
+        },
+        {
+          "kind": "road",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Market Flat",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Market Flat",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Market Flat",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.21087337248027327
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.028912752121686938
+        },
+        {
+          "kind": "path",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "shop",
+          "structureLabel": "Corner Shop",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "shop",
+          "structureLabel": "Corner Shop",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "shop",
+          "structureLabel": "Corner Shop",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.03756638187915087
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Alder House",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Alder House",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Alder House",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.35205004801973705
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.10972316879779101
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.3551643390208483
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.013694621808826924
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.14602215960621834
+        }
+      ],
+      [
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.1583672712557018
+        },
+        {
+          "kind": "road",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.2666001541540027
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.008743040729314089
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.3583531071431935
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.3427012406289578
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.26648537972941994
+        },
+        {
+          "kind": "path",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.09541873000562191
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Willow House",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Willow House",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Willow House",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.01964721204712987
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.3843519832007587
+        },
+        {
+          "kind": "water",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": false,
+          "elevation": 0
+        },
+        {
+          "kind": "water",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": false,
+          "elevation": 0
+        },
+        {
+          "kind": "water",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": false,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.335239935386926
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.006004224624484778
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.32905145445838574
+        }
+      ],
+      [
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.1963924527168274
+        },
+        {
+          "kind": "road",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.10231835367158056
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.11016523260623218
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.27113328836858275
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.3224884447641671
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.35474910913035274
+        },
+        {
+          "kind": "path",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.07499458696693183
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Willow House",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Willow House",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Willow House",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.23935006298124792
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.10555233862251044
+        },
+        {
+          "kind": "water",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": false,
+          "elevation": 0
+        },
+        {
+          "kind": "water",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": false,
+          "elevation": 0
+        },
+        {
+          "kind": "water",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": false,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.16681977743282916
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.35954201528802515
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.33785020699724555
+        }
+      ],
+      [
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.11727444054558873
+        },
+        {
+          "kind": "road",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.03486013179644942
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.2886730881407857
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.36559757571667434
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.27514195712283257
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.14034174447879197
+        },
+        {
+          "kind": "path",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.39301235340535645
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Willow House",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Willow House",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": "home",
+          "structureLabel": "Willow House",
+          "indoor": true,
+          "walkable": true,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.3845998981036246
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.17325454726815226
+        },
+        {
+          "kind": "water",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": false,
+          "elevation": 0
+        },
+        {
+          "kind": "water",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": false,
+          "elevation": 0
+        },
+        {
+          "kind": "water",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": false,
+          "elevation": 0
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.18930229675024748
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.1274415954016149
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.21502643739804628
+        }
+      ],
+      [
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.009086953196674586
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.3633663044311106
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.2908580102957785
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.21669198656454683
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.3661211084574461
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.19077102513983846
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.18714757906273008
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.35314471470192077
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.04826630279421806
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.1914282207377255
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.03159724352881312
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.28879902185872197
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.19567282348871232
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.09107340062037111
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.36771324127912525
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.1132234056480229
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.2540616816841066
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.3144614170305431
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.2179582891985774
+        },
+        {
+          "kind": "grass",
+          "structure": null,
+          "structureLabel": null,
+          "indoor": false,
+          "walkable": true,
+          "elevation": 0.16101152375340463
+        }
+      ]
+    ],
+    "objects": [
+      {
+        "id": "obj-0",
+        "kind": "workstation",
+        "label": "Assembly bench A",
+        "cell": {
+          "x": 3,
+          "z": 3
+        },
+        "ownerId": null,
+        "capacity": 1,
+        "occupants": [],
+        "amount": 0,
+        "costPerUse": 0,
+        "benefit": ""
+      },
+      {
+        "id": "obj-1",
+        "kind": "workstation",
+        "label": "Assembly bench B",
+        "cell": {
+          "x": 4,
+          "z": 3
+        },
+        "ownerId": null,
+        "capacity": 1,
+        "occupants": [],
+        "amount": 0,
+        "costPerUse": 0,
+        "benefit": ""
+      },
+      {
+        "id": "obj-2",
+        "kind": "workstation",
+        "label": "Assembly bench C",
+        "cell": {
+          "x": 3,
+          "z": 4
+        },
+        "ownerId": null,
+        "capacity": 1,
+        "occupants": [],
+        "amount": 0,
+        "costPerUse": 0,
+        "benefit": ""
+      },
+      {
+        "id": "obj-3",
+        "kind": "workstation",
+        "label": "Assembly bench D",
+        "cell": {
+          "x": 4,
+          "z": 4
+        },
+        "ownerId": null,
+        "capacity": 1,
+        "occupants": [],
+        "amount": 0,
+        "costPerUse": 0,
+        "benefit": ""
+      },
+      {
+        "id": "obj-4",
+        "kind": "pollution-source",
+        "label": "Factory smokestack",
+        "cell": {
+          "x": 5,
+          "z": 5
+        },
+        "ownerId": null,
+        "capacity": 1,
+        "occupants": [],
+        "amount": 0,
+        "costPerUse": 0,
+        "benefit": "Emits air pollution while the factory operates.",
+        "emission": {
+          "perMinute": 14,
+          "filterInstalled": false
+        }
+      },
+      {
+        "id": "obj-5",
+        "kind": "bed",
+        "label": "Fern House bed",
+        "cell": {
+          "x": 3,
+          "z": 9
+        },
+        "ownerId": "mara",
+        "capacity": 1,
+        "occupants": [],
+        "amount": 0,
+        "costPerUse": 0,
+        "benefit": ""
+      },
+      {
+        "id": "obj-6",
+        "kind": "food",
+        "label": "Fern House pantry",
+        "cell": {
+          "x": 2,
+          "z": 10
+        },
+        "ownerId": null,
+        "capacity": 1,
+        "occupants": [],
+        "amount": 4,
+        "costPerUse": 0,
+        "benefit": ""
+      },
+      {
+        "id": "obj-7",
+        "kind": "bed",
+        "label": "Worker's Lodge bed",
+        "cell": {
+          "x": 10,
+          "z": 2
+        },
+        "ownerId": "fern",
+        "capacity": 1,
+        "occupants": [],
+        "amount": 0,
+        "costPerUse": 0,
+        "benefit": ""
+      },
+      {
+        "id": "obj-8",
+        "kind": "food",
+        "label": "Worker's Lodge pantry",
+        "cell": {
+          "x": 9,
+          "z": 3
+        },
+        "ownerId": null,
+        "capacity": 1,
+        "occupants": [],
+        "amount": 4,
+        "costPerUse": 0,
+        "benefit": ""
+      },
+      {
+        "id": "obj-9",
+        "kind": "bed",
+        "label": "Market Flat bed",
+        "cell": {
+          "x": 14,
+          "z": 2
+        },
+        "ownerId": "tomas",
+        "capacity": 1,
+        "occupants": [],
+        "amount": 0,
+        "costPerUse": 0,
+        "benefit": ""
+      },
+      {
+        "id": "obj-10",
+        "kind": "food",
+        "label": "Market Flat pantry",
+        "cell": {
+          "x": 13,
+          "z": 3
+        },
+        "ownerId": null,
+        "capacity": 1,
+        "occupants": [],
+        "amount": 4,
+        "costPerUse": 0,
+        "benefit": ""
+      },
+      {
+        "id": "obj-11",
+        "kind": "bed",
+        "label": "Willow House bed",
+        "cell": {
+          "x": 17,
+          "z": 10
+        },
+        "ownerId": "lena",
+        "capacity": 1,
+        "occupants": [],
+        "amount": 0,
+        "costPerUse": 0,
+        "benefit": ""
+      },
+      {
+        "id": "obj-12",
+        "kind": "food",
+        "label": "Willow House pantry",
+        "cell": {
+          "x": 16,
+          "z": 10
+        },
+        "ownerId": null,
+        "capacity": 1,
+        "occupants": [],
+        "amount": 4,
+        "costPerUse": 0,
+        "benefit": ""
+      },
+      {
+        "id": "obj-13",
+        "kind": "bed",
+        "label": "Alder House bed",
+        "cell": {
+          "x": 14,
+          "z": 12
+        },
+        "ownerId": "person-4",
+        "capacity": 1,
+        "occupants": [],
+        "amount": 0,
+        "costPerUse": 0,
+        "benefit": ""
+      },
+      {
+        "id": "obj-14",
+        "kind": "food",
+        "label": "Alder House pantry",
+        "cell": {
+          "x": 13,
+          "z": 13
+        },
+        "ownerId": null,
+        "capacity": 1,
+        "occupants": [],
+        "amount": 4,
+        "costPerUse": 0,
+        "benefit": ""
+      },
+      {
+        "id": "obj-15",
+        "kind": "food",
+        "label": "Grocer's stall",
+        "cell": {
+          "x": 14,
+          "z": 8
+        },
+        "ownerId": null,
+        "capacity": 1,
+        "occupants": [],
+        "amount": 40,
+        "costPerUse": 6,
+        "benefit": "A meal (reduces hunger)."
+      },
+      {
+        "id": "obj-16",
+        "kind": "food",
+        "label": "Market stall",
+        "cell": {
+          "x": 13,
+          "z": 8
+        },
+        "ownerId": null,
+        "capacity": 1,
+        "occupants": [],
+        "amount": 40,
+        "costPerUse": 6,
+        "benefit": "A meal (reduces hunger)."
+      },
+      {
+        "id": "obj-17",
+        "kind": "seat",
+        "label": "Shop stool",
+        "cell": {
+          "x": 13,
+          "z": 9
+        },
+        "ownerId": null,
+        "capacity": 1,
+        "occupants": [],
+        "amount": 0,
+        "costPerUse": 0,
+        "benefit": ""
+      },
+      {
+        "id": "obj-18",
+        "kind": "seat",
+        "label": "Plaza bench N",
+        "cell": {
+          "x": 10,
+          "z": 12
+        },
+        "ownerId": null,
+        "capacity": 2,
+        "occupants": [],
+        "amount": 0,
+        "costPerUse": 0,
+        "benefit": ""
+      },
+      {
+        "id": "obj-19",
+        "kind": "seat",
+        "label": "Plaza bench S",
+        "cell": {
+          "x": 11,
+          "z": 14
+        },
+        "ownerId": null,
+        "capacity": 2,
+        "occupants": [],
+        "amount": 0,
+        "costPerUse": 0,
+        "benefit": ""
+      },
+      {
+        "id": "obj-20",
+        "kind": "service",
+        "label": "Clinic desk A",
+        "cell": {
+          "x": 3,
+          "z": 15
+        },
+        "ownerId": null,
+        "capacity": 1,
+        "occupants": [],
+        "amount": 0,
+        "costPerUse": 25,
+        "benefit": "A care visit (boosts physical wellbeing, reduces stress)."
+      },
+      {
+        "id": "obj-21",
+        "kind": "service",
+        "label": "Clinic desk B",
+        "cell": {
+          "x": 2,
+          "z": 15
+        },
+        "ownerId": null,
+        "capacity": 1,
+        "occupants": [],
+        "amount": 0,
+        "costPerUse": 25,
+        "benefit": "A care visit (boosts physical wellbeing, reduces stress)."
+      },
+      {
+        "id": "obj-22",
+        "kind": "bed",
+        "label": "Care bed",
+        "cell": {
+          "x": 2,
+          "z": 14
+        },
+        "ownerId": null,
+        "capacity": 1,
+        "occupants": [],
+        "amount": 0,
+        "costPerUse": 0,
+        "benefit": ""
+      }
+    ],
+    "structures": [
+      {
+        "kind": "factory",
+        "label": "Harbor Works",
+        "cells": [
+          {
+            "x": 2,
+            "z": 2
+          },
+          {
+            "x": 2,
+            "z": 3
+          },
+          {
+            "x": 2,
+            "z": 4
+          },
+          {
+            "x": 2,
+            "z": 5
+          },
+          {
+            "x": 3,
+            "z": 2
+          },
+          {
+            "x": 3,
+            "z": 3
+          },
+          {
+            "x": 3,
+            "z": 4
+          },
+          {
+            "x": 3,
+            "z": 5
+          },
+          {
+            "x": 4,
+            "z": 2
+          },
+          {
+            "x": 4,
+            "z": 3
+          },
+          {
+            "x": 4,
+            "z": 4
+          },
+          {
+            "x": 4,
+            "z": 5
+          },
+          {
+            "x": 5,
+            "z": 2
+          },
+          {
+            "x": 5,
+            "z": 3
+          },
+          {
+            "x": 5,
+            "z": 4
+          },
+          {
+            "x": 5,
+            "z": 5
+          }
+        ]
+      },
+      {
+        "kind": "home",
+        "label": "Fern House",
+        "cells": [
+          {
+            "x": 2,
+            "z": 9
+          },
+          {
+            "x": 2,
+            "z": 10
+          },
+          {
+            "x": 2,
+            "z": 11
+          },
+          {
+            "x": 3,
+            "z": 9
+          },
+          {
+            "x": 3,
+            "z": 10
+          },
+          {
+            "x": 3,
+            "z": 11
+          },
+          {
+            "x": 4,
+            "z": 9
+          },
+          {
+            "x": 4,
+            "z": 10
+          },
+          {
+            "x": 4,
+            "z": 11
+          }
+        ]
+      },
+      {
+        "kind": "home",
+        "label": "Worker's Lodge",
+        "cells": [
+          {
+            "x": 9,
+            "z": 2
+          },
+          {
+            "x": 9,
+            "z": 3
+          },
+          {
+            "x": 9,
+            "z": 4
+          },
+          {
+            "x": 10,
+            "z": 2
+          },
+          {
+            "x": 10,
+            "z": 3
+          },
+          {
+            "x": 10,
+            "z": 4
+          },
+          {
+            "x": 11,
+            "z": 2
+          },
+          {
+            "x": 11,
+            "z": 3
+          },
+          {
+            "x": 11,
+            "z": 4
+          }
+        ]
+      },
+      {
+        "kind": "home",
+        "label": "Market Flat",
+        "cells": [
+          {
+            "x": 13,
+            "z": 2
+          },
+          {
+            "x": 13,
+            "z": 3
+          },
+          {
+            "x": 13,
+            "z": 4
+          },
+          {
+            "x": 14,
+            "z": 2
+          },
+          {
+            "x": 14,
+            "z": 3
+          },
+          {
+            "x": 14,
+            "z": 4
+          },
+          {
+            "x": 15,
+            "z": 2
+          },
+          {
+            "x": 15,
+            "z": 3
+          },
+          {
+            "x": 15,
+            "z": 4
+          }
+        ]
+      },
+      {
+        "kind": "home",
+        "label": "Willow House",
+        "cells": [
+          {
+            "x": 16,
+            "z": 9
+          },
+          {
+            "x": 16,
+            "z": 10
+          },
+          {
+            "x": 16,
+            "z": 11
+          },
+          {
+            "x": 17,
+            "z": 9
+          },
+          {
+            "x": 17,
+            "z": 10
+          },
+          {
+            "x": 17,
+            "z": 11
+          },
+          {
+            "x": 18,
+            "z": 9
+          },
+          {
+            "x": 18,
+            "z": 10
+          },
+          {
+            "x": 18,
+            "z": 11
+          }
+        ]
+      },
+      {
+        "kind": "home",
+        "label": "Alder House",
+        "cells": [
+          {
+            "x": 13,
+            "z": 12
+          },
+          {
+            "x": 13,
+            "z": 13
+          },
+          {
+            "x": 13,
+            "z": 14
+          },
+          {
+            "x": 14,
+            "z": 12
+          },
+          {
+            "x": 14,
+            "z": 13
+          },
+          {
+            "x": 14,
+            "z": 14
+          },
+          {
+            "x": 15,
+            "z": 12
+          },
+          {
+            "x": 15,
+            "z": 13
+          },
+          {
+            "x": 15,
+            "z": 14
+          }
+        ]
+      },
+      {
+        "kind": "shop",
+        "label": "Corner Shop",
+        "cells": [
+          {
+            "x": 13,
+            "z": 8
+          },
+          {
+            "x": 13,
+            "z": 9
+          },
+          {
+            "x": 13,
+            "z": 10
+          },
+          {
+            "x": 14,
+            "z": 8
+          },
+          {
+            "x": 14,
+            "z": 9
+          },
+          {
+            "x": 14,
+            "z": 10
+          },
+          {
+            "x": 15,
+            "z": 8
+          },
+          {
+            "x": 15,
+            "z": 9
+          },
+          {
+            "x": 15,
+            "z": 10
+          }
+        ]
+      },
+      {
+        "kind": "social",
+        "label": "Green Plaza",
+        "cells": [
+          {
+            "x": 9,
+            "z": 12
+          },
+          {
+            "x": 9,
+            "z": 13
+          },
+          {
+            "x": 9,
+            "z": 14
+          },
+          {
+            "x": 9,
+            "z": 15
+          },
+          {
+            "x": 10,
+            "z": 12
+          },
+          {
+            "x": 10,
+            "z": 13
+          },
+          {
+            "x": 10,
+            "z": 14
+          },
+          {
+            "x": 10,
+            "z": 15
+          },
+          {
+            "x": 11,
+            "z": 12
+          },
+          {
+            "x": 11,
+            "z": 13
+          },
+          {
+            "x": 11,
+            "z": 14
+          },
+          {
+            "x": 11,
+            "z": 15
+          },
+          {
+            "x": 12,
+            "z": 12
+          },
+          {
+            "x": 12,
+            "z": 13
+          },
+          {
+            "x": 12,
+            "z": 14
+          },
+          {
+            "x": 12,
+            "z": 15
+          }
+        ]
+      },
+      {
+        "kind": "clinic",
+        "label": "Clover Clinic",
+        "cells": [
+          {
+            "x": 2,
+            "z": 14
+          },
+          {
+            "x": 2,
+            "z": 15
+          },
+          {
+            "x": 2,
+            "z": 16
+          },
+          {
+            "x": 3,
+            "z": 14
+          },
+          {
+            "x": 3,
+            "z": 15
+          },
+          {
+            "x": 3,
+            "z": 16
+          },
+          {
+            "x": 4,
+            "z": 14
+          },
+          {
+            "x": 4,
+            "z": 15
+          },
+          {
+            "x": 4,
+            "z": 16
+          }
+        ]
+      }
+    ]
+  },
+  "characters": [
+    {
+      "id": "mara",
+      "name": "Mara",
+      "role": "Factory worker",
+      "education": "Vocational",
+      "income": {
+        "kind": "wage",
+        "amountPerDay": 90,
+        "payer": "factory"
+      },
+      "backstory": "Works the assembly line at Harbor Works. She values the steady wage but coughs on windy days when the smokestack turns toward town.",
+      "color": "#e07a5f",
+      "accessory": "goggles",
+      "personality": {
+        "sociability": 0.6,
+        "curiosity": 0.4,
+        "patience": 0.5,
+        "confidence": 0.7,
+        "cooperation": 0.6,
+        "caution": 0.3,
+        "emotionalSensitivity": 0.4
+      },
+      "needs": {
+        "energy": 91.46120616118424,
+        "hunger": 66.05934247747064,
+        "mood": 67.5288553526625,
+        "stress": 15,
+        "socialComfort": 49.93428532965481,
+        "physicalWellbeing": 88
+      },
+      "emotion": "calm",
+      "emotionIntensity": 0.2,
+      "currentAction": {
+        "type": "travel",
+        "targetObjectId": "obj-0",
+        "targetCell": {
+          "x": 3,
+          "z": 3
+        },
+        "partnerId": null,
+        "startedAt": 480,
+        "progressMinutes": 0
+      },
+      "currentGoal": "Traveling",
+      "actionReasons": [
+        "It is 08:00 — during the 8:00–16:00 shift.",
+        "Travel ~6 cells to reach it."
+      ],
+      "lastDecisionMinute": 480,
+      "stats": {
+        "workMinutes": 0,
+        "mealsEaten": 0,
+        "careVisits": 0,
+        "socialInteractions": 0,
+        "minutesByAction": {
+          "idle": 0,
+          "travel": 0,
+          "work": 0,
+          "eat": 0,
+          "rest": 0,
+          "socialize": 0,
+          "seek_care": 0,
+          "recover": 0
+        }
+      },
+      "pos": {
+        "x": 3,
+        "z": 9
+      },
+      "path": [],
+      "homeCell": {
+        "x": 3,
+        "z": 9
+      },
+      "workCell": {
+        "x": 3,
+        "z": 3
+      },
+      "workHours": [
+        8,
+        16
+      ],
+      "attitude": {
+        "supportEmissionControls": 0.05
+      },
+      "beliefs": {
+        "perceivesBadAir": false,
+        "knowsFilterInstalled": false,
+        "informedAboutHealth": false
+      },
+      "household": {
+        "cashMinor": 120,
+        "ledger": []
+      },
+      "relationships": {
+        "tomas": {
+          "familiarity": 0.4,
+          "trust": 0.4,
+          "recentTension": 0
+        },
+        "fern": {
+          "familiarity": 0.19,
+          "trust": 0.225,
+          "recentTension": 0
+        },
+        "lena": {
+          "familiarity": 0.2,
+          "trust": 0.3,
+          "recentTension": 0
+        }
+      },
+      "memories": [
+        {
+          "id": "mara-m0",
+          "time": 0,
+          "kind": "preference",
+          "importance": 0.3,
+          "text": "I live at home and work at my job (education: vocational).",
+          "source": "world",
+          "participants": [
+            "mara"
+          ]
+        }
+      ],
+      "exposure": {
+        "currentConcentration": 0,
+        "accumulatedExposure": 0,
+        "indoorFactor": 1,
+        "exposureHistory": [],
+        "noiseLevel": 0
+      },
+      "socialCooldowns": {},
+      "intention": null,
+      "emotionReason": null,
+      "emotionExpiresAt": 0,
+      "socialModel": {
+        "fern": {
+          "supportsControls": 0.38067350497003644,
+          "trustworthiness": 0.225,
+          "wealth": 0.3
+        },
+        "tomas": {
+          "supportsControls": 0.16483563173096627,
+          "trustworthiness": 0.4,
+          "wealth": 0.5
+        },
+        "lena": {
+          "supportsControls": 0.2450706029543653,
+          "trustworthiness": 0.3,
+          "wealth": 0.43333333333333335
+        },
+        "person-4": {
+          "supportsControls": 0.02509131680708377,
+          "trustworthiness": 0.3,
+          "wealth": 0.2
+        }
+      }
+    },
+    {
+      "id": "fern",
+      "name": "Fern",
+      "role": "Resident",
+      "education": "Basic",
+      "income": {
+        "kind": "allowance",
+        "amountPerDay": 45,
+        "payer": "external"
+      },
+      "backstory": "Lives in the house closest to the factory. She keeps a tidy garden and worries about the grey haze that settles on her windows.",
+      "color": "#81b29a",
+      "accessory": "hat",
+      "personality": {
+        "sociability": 0.4,
+        "curiosity": 0.6,
+        "patience": 0.7,
+        "confidence": 0.4,
+        "cooperation": 0.7,
+        "caution": 0.8,
+        "emotionalSensitivity": 0.8
+      },
+      "needs": {
+        "energy": 94.4754578745924,
+        "hunger": 75.66019757091999,
+        "mood": 75.35441018175334,
+        "stress": 28,
+        "socialComfort": 52.60450600972399,
+        "physicalWellbeing": 78
+      },
+      "emotion": "calm",
+      "emotionIntensity": 0.2,
+      "currentAction": {
+        "type": "idle",
+        "targetObjectId": null,
+        "targetCell": null,
+        "partnerId": null,
+        "startedAt": 480,
+        "progressMinutes": 0
+      },
+      "currentGoal": "Idle",
+      "actionReasons": [
+        "Nothing urgent to do."
+      ],
+      "lastDecisionMinute": 480,
+      "stats": {
+        "workMinutes": 0,
+        "mealsEaten": 0,
+        "careVisits": 0,
+        "socialInteractions": 0,
+        "minutesByAction": {
+          "idle": 0,
+          "travel": 0,
+          "work": 0,
+          "eat": 0,
+          "rest": 0,
+          "socialize": 0,
+          "seek_care": 0,
+          "recover": 0
+        }
+      },
+      "pos": {
+        "x": 10,
+        "z": 2
+      },
+      "path": [],
+      "homeCell": {
+        "x": 10,
+        "z": 2
+      },
+      "workCell": null,
+      "workHours": [
+        0,
+        0
+      ],
+      "attitude": {
+        "supportEmissionControls": 0.3
+      },
+      "beliefs": {
+        "perceivesBadAir": false,
+        "knowsFilterInstalled": false,
+        "informedAboutHealth": false
+      },
+      "household": {
+        "cashMinor": 90,
+        "ledger": []
+      },
+      "relationships": {
+        "lena": {
+          "familiarity": 0.35,
+          "trust": 0.45,
+          "recentTension": 0
+        },
+        "mara": {
+          "familiarity": 0.2,
+          "trust": 0.25,
+          "recentTension": 0
+        },
+        "tomas": {
+          "familiarity": 0.4,
+          "trust": 0.35,
+          "recentTension": 0
+        }
+      },
+      "memories": [
+        {
+          "id": "fern-m0",
+          "time": 0,
+          "kind": "preference",
+          "importance": 0.3,
+          "text": "I live at home (education: basic).",
+          "source": "world",
+          "participants": [
+            "fern"
+          ]
+        }
+      ],
+      "exposure": {
+        "currentConcentration": 0,
+        "accumulatedExposure": 0,
+        "indoorFactor": 1,
+        "exposureHistory": [],
+        "noiseLevel": 0
+      },
+      "socialCooldowns": {},
+      "intention": null,
+      "emotionReason": null,
+      "emotionExpiresAt": 0,
+      "socialModel": {
+        "mara": {
+          "supportsControls": 0.16351988120004535,
+          "trustworthiness": 0.25,
+          "wealth": 0.4
+        },
+        "tomas": {
+          "supportsControls": 0.2925410358700901,
+          "trustworthiness": 0.35,
+          "wealth": 0.5
+        },
+        "lena": {
+          "supportsControls": 0.16605431626085193,
+          "trustworthiness": 0.45,
+          "wealth": 0.43333333333333335
+        },
+        "person-4": {
+          "supportsControls": -0.047268442856147896,
+          "trustworthiness": 0.3,
+          "wealth": 0.2
+        }
+      }
+    },
+    {
+      "id": "tomas",
+      "name": "Tomas",
+      "role": "Shopkeeper",
+      "education": "Basic",
+      "income": {
+        "kind": "sales",
+        "amountPerDay": 0,
+        "payer": "sales"
+      },
+      "backstory": "Runs the Corner Shop. His income depends on whether neighbors have money to spend, so he watches the whole town's fortunes.",
+      "color": "#e0b04f",
+      "accessory": "apron",
+      "personality": {
+        "sociability": 0.8,
+        "curiosity": 0.5,
+        "patience": 0.6,
+        "confidence": 0.6,
+        "cooperation": 0.6,
+        "caution": 0.4,
+        "emotionalSensitivity": 0.5
+      },
+      "needs": {
+        "energy": 94.9211766764056,
+        "hunger": 68.25567825511098,
+        "mood": 74.38748659472913,
+        "stress": 15,
+        "socialComfort": 61.147257157601416,
+        "physicalWellbeing": 86
+      },
+      "emotion": "calm",
+      "emotionIntensity": 0.2,
+      "currentAction": {
+        "type": "travel",
+        "targetObjectId": "obj-15",
+        "targetCell": {
+          "x": 14,
+          "z": 8
+        },
+        "partnerId": null,
+        "startedAt": 480,
+        "progressMinutes": 0
+      },
+      "currentGoal": "Traveling",
+      "actionReasons": [
+        "The 9:00 shift starts soon.",
+        "Travel ~6 cells to reach it."
+      ],
+      "lastDecisionMinute": 480,
+      "stats": {
+        "workMinutes": 0,
+        "mealsEaten": 0,
+        "careVisits": 0,
+        "socialInteractions": 0,
+        "minutesByAction": {
+          "idle": 0,
+          "travel": 0,
+          "work": 0,
+          "eat": 0,
+          "rest": 0,
+          "socialize": 0,
+          "seek_care": 0,
+          "recover": 0
+        }
+      },
+      "pos": {
+        "x": 14,
+        "z": 2
+      },
+      "path": [],
+      "homeCell": {
+        "x": 14,
+        "z": 2
+      },
+      "workCell": {
+        "x": 14,
+        "z": 8
+      },
+      "workHours": [
+        9,
+        18
+      ],
+      "attitude": {
+        "supportEmissionControls": 0.15
+      },
+      "beliefs": {
+        "perceivesBadAir": false,
+        "knowsFilterInstalled": false,
+        "informedAboutHealth": false
+      },
+      "household": {
+        "cashMinor": 150,
+        "ledger": []
+      },
+      "relationships": {
+        "mara": {
+          "familiarity": 0.38,
+          "trust": 0.36000000000000004,
+          "recentTension": 0
+        },
+        "fern": {
+          "familiarity": 0.38,
+          "trust": 0.315,
+          "recentTension": 0
+        },
+        "lena": {
+          "familiarity": 0.2375,
+          "trust": 0.27,
+          "recentTension": 0
+        }
+      },
+      "memories": [
+        {
+          "id": "tomas-m0",
+          "time": 0,
+          "kind": "preference",
+          "importance": 0.3,
+          "text": "I live at home and work at my job (education: basic).",
+          "source": "world",
+          "participants": [
+            "tomas"
+          ]
+        }
+      ],
+      "exposure": {
+        "currentConcentration": 0,
+        "accumulatedExposure": 0,
+        "indoorFactor": 1,
+        "exposureHistory": [],
+        "noiseLevel": 0
+      },
+      "socialCooldowns": {},
+      "intention": null,
+      "emotionReason": null,
+      "emotionExpiresAt": 0,
+      "socialModel": {
+        "mara": {
+          "supportsControls": 0.08257590506691487,
+          "trustworthiness": 0.36000000000000004,
+          "wealth": 0.4
+        },
+        "fern": {
+          "supportsControls": 0.24675466096960008,
+          "trustworthiness": 0.315,
+          "wealth": 0.3
+        },
+        "lena": {
+          "supportsControls": 0.20677686913404614,
+          "trustworthiness": 0.27,
+          "wealth": 0.43333333333333335
+        },
+        "person-4": {
+          "supportsControls": 0.004145478131249533,
+          "trustworthiness": 0.3,
+          "wealth": 0.2
+        }
+      }
+    },
+    {
+      "id": "lena",
+      "name": "Lena",
+      "role": "Caregiver",
+      "education": "Higher",
+      "income": {
+        "kind": "wage",
+        "amountPerDay": 70,
+        "payer": "external"
+      },
+      "backstory": "Runs the Clover Clinic. She sees the same tired faces return and wishes people could afford care before they feel unwell.",
+      "color": "#9a8fbf",
+      "accessory": "scarf",
+      "personality": {
+        "sociability": 0.7,
+        "curiosity": 0.5,
+        "patience": 0.8,
+        "confidence": 0.5,
+        "cooperation": 0.9,
+        "caution": 0.5,
+        "emotionalSensitivity": 0.6
+      },
+      "needs": {
+        "energy": 93.64755965396762,
+        "hunger": 70.61169103905559,
+        "mood": 69.5802658572793,
+        "stress": 12,
+        "socialComfort": 50.199329796712846,
+        "physicalWellbeing": 90
+      },
+      "emotion": "calm",
+      "emotionIntensity": 0.2,
+      "currentAction": {
+        "type": "idle",
+        "targetObjectId": null,
+        "targetCell": null,
+        "partnerId": null,
+        "startedAt": 480,
+        "progressMinutes": 0
+      },
+      "currentGoal": "Idle",
+      "actionReasons": [
+        "Nothing urgent to do."
+      ],
+      "lastDecisionMinute": 480,
+      "stats": {
+        "workMinutes": 0,
+        "mealsEaten": 0,
+        "careVisits": 0,
+        "socialInteractions": 0,
+        "minutesByAction": {
+          "idle": 0,
+          "travel": 0,
+          "work": 0,
+          "eat": 0,
+          "rest": 0,
+          "socialize": 0,
+          "seek_care": 0,
+          "recover": 0
+        }
+      },
+      "pos": {
+        "x": 17,
+        "z": 10
+      },
+      "path": [],
+      "homeCell": {
+        "x": 17,
+        "z": 10
+      },
+      "workCell": {
+        "x": 3,
+        "z": 15
+      },
+      "workHours": [
+        10,
+        16
+      ],
+      "attitude": {
+        "supportEmissionControls": 0.25
+      },
+      "beliefs": {
+        "perceivesBadAir": false,
+        "knowsFilterInstalled": false,
+        "informedAboutHealth": false
+      },
+      "household": {
+        "cashMinor": 130,
+        "ledger": []
+      },
+      "relationships": {
+        "fern": {
+          "familiarity": 0.33249999999999996,
+          "trust": 0.405,
+          "recentTension": 0
+        },
+        "mara": {
+          "familiarity": 0.19,
+          "trust": 0.27,
+          "recentTension": 0
+        },
+        "tomas": {
+          "familiarity": 0.25,
+          "trust": 0.3,
+          "recentTension": 0
+        },
+        "person-4": {
+          "familiarity": 0.05894627782981843,
+          "trust": 0.21099159209989013,
+          "recentTension": 0
+        }
+      },
+      "memories": [
+        {
+          "id": "lena-m0",
+          "time": 0,
+          "kind": "preference",
+          "importance": 0.3,
+          "text": "I live at home and work at my job (education: higher).",
+          "source": "world",
+          "participants": [
+            "lena"
+          ]
+        }
+      ],
+      "exposure": {
+        "currentConcentration": 0,
+        "accumulatedExposure": 0,
+        "indoorFactor": 1,
+        "exposureHistory": [],
+        "noiseLevel": 0
+      },
+      "socialCooldowns": {},
+      "intention": null,
+      "emotionReason": null,
+      "emotionExpiresAt": 0,
+      "socialModel": {
+        "mara": {
+          "supportsControls": 0.19810501988977192,
+          "trustworthiness": 0.27,
+          "wealth": 0.4
+        },
+        "fern": {
+          "supportsControls": 0.38663818684872236,
+          "trustworthiness": 0.405,
+          "wealth": 0.3
+        },
+        "tomas": {
+          "supportsControls": 0.0973006524844095,
+          "trustworthiness": 0.3,
+          "wealth": 0.5
+        },
+        "person-4": {
+          "supportsControls": 0.14645832974929363,
+          "trustworthiness": 0.21099159209989013,
+          "wealth": 0.2
+        }
+      }
+    },
+    {
+      "id": "person-4",
+      "name": "Ivo",
+      "role": "Factory worker",
+      "education": "Basic",
+      "income": {
+        "kind": "wage",
+        "amountPerDay": 90,
+        "payer": "factory"
+      },
+      "backstory": "Ivo is a factory worker in the settlement.",
+      "color": "#e07a5f",
+      "accessory": "hat",
+      "personality": {
+        "sociability": 0.2977164149750024,
+        "curiosity": 0.43800153566990047,
+        "patience": 0.7342414013575763,
+        "confidence": 0.8677637777756901,
+        "cooperation": 0.6506543023511768,
+        "caution": 0.7627719728974625,
+        "emotionalSensitivity": 0.35728599384892734
+      },
+      "needs": {
+        "energy": 88.26896789856255,
+        "hunger": 66.18903232738376,
+        "mood": 77.33118191175163,
+        "stress": 32,
+        "socialComfort": 53.41996080195531,
+        "physicalWellbeing": 88
+      },
+      "emotion": "calm",
+      "emotionIntensity": 0.2,
+      "currentAction": {
+        "type": "travel",
+        "targetObjectId": "obj-1",
+        "targetCell": {
+          "x": 4,
+          "z": 3
+        },
+        "partnerId": null,
+        "startedAt": 480,
+        "progressMinutes": 0
+      },
+      "currentGoal": "Traveling",
+      "actionReasons": [
+        "It is 08:00 — during the 8:00–16:00 shift.",
+        "Travel ~19 cells to reach it."
+      ],
+      "lastDecisionMinute": 480,
+      "stats": {
+        "workMinutes": 0,
+        "mealsEaten": 0,
+        "careVisits": 0,
+        "socialInteractions": 0,
+        "minutesByAction": {
+          "idle": 0,
+          "travel": 0,
+          "work": 0,
+          "eat": 0,
+          "rest": 0,
+          "socialize": 0,
+          "seek_care": 0,
+          "recover": 0
+        }
+      },
+      "pos": {
+        "x": 14,
+        "z": 12
+      },
+      "path": [],
+      "homeCell": {
+        "x": 14,
+        "z": 12
+      },
+      "workCell": {
+        "x": 4,
+        "z": 3
+      },
+      "workHours": [
+        8,
+        16
+      ],
+      "attitude": {
+        "supportEmissionControls": 0.05883495851885526
+      },
+      "beliefs": {
+        "perceivesBadAir": false,
+        "knowsFilterInstalled": false,
+        "informedAboutHealth": false
+      },
+      "household": {
+        "cashMinor": 60,
+        "ledger": []
+      },
+      "relationships": {
+        "lena": {
+          "familiarity": 0.05305165004683659,
+          "trust": 0.3320805513998494,
+          "recentTension": 0
+        }
+      },
+      "memories": [
+        {
+          "id": "person-4-m0",
+          "time": 0,
+          "kind": "preference",
+          "importance": 0.3,
+          "text": "I live at home and work at my job (education: basic).",
+          "source": "world",
+          "participants": [
+            "person-4"
+          ]
+        }
+      ],
+      "exposure": {
+        "currentConcentration": 0,
+        "accumulatedExposure": 0,
+        "indoorFactor": 1,
+        "exposureHistory": [],
+        "noiseLevel": 0
+      },
+      "socialCooldowns": {},
+      "intention": null,
+      "emotionReason": null,
+      "emotionExpiresAt": 0,
+      "socialModel": {
+        "mara": {
+          "supportsControls": -0.009606306813657275,
+          "trustworthiness": 0.3,
+          "wealth": 0.4
+        },
+        "fern": {
+          "supportsControls": 0.19092571742366998,
+          "trustworthiness": 0.3,
+          "wealth": 0.3
+        },
+        "tomas": {
+          "supportsControls": 0.2858766776276752,
+          "trustworthiness": 0.3,
+          "wealth": 0.5
+        },
+        "lena": {
+          "supportsControls": 0.1384034584509209,
+          "trustworthiness": 0.3320805513998494,
+          "wealth": 0.43333333333333335
+        }
+      }
+    }
+  ],
+  "factory": {
+    "cashMinor": 1000,
+    "ledger": [],
+    "filterInstalled": false,
+    "filterOperating": false,
+    "baseEmissionPerMinute": 14,
+    "currentEmissionPerMinute": 14
+  },
+  "pollution": {
+    "grid": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "diffusion": 0.12,
+    "decay": 0.02,
+    "indoorFactor": 0.25
+  },
+  "noise": {
+    "grid": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "diffusion": 0.1,
+    "decay": 0.03,
+    "indoorFactor": 0.5
+  },
+  "weather": {
+    "condition": "clear",
+    "temperature": 23
+  },
+  "events": [],
+  "clinicQueue": []
+}
